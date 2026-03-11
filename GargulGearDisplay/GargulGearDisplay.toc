@@ -1,0 +1,9 @@
+## Interface: 20505
+## Title: GargulGearDisplay
+## Notes: Shows equipped gear for rollers in Gargul's Master Looter roll window
+## Author: Gargul Community
+## Version: 1.0.0
+## Dependencies: Gargul
+## DefaultState: enabled
+
+GargulGearDisplay.lua
